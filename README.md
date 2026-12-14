@@ -1,0 +1,2 @@
+# readstar
+myread
